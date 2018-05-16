@@ -1,10 +1,19 @@
 # COMMIT
 ## Index
-* [Glossary](#glossary)
-  * [Example 1](#example-1)
-  * Example 2
-* Commit messages
-* Git flow
+* [Glossary](#glossary)                                                                                                                                                                                                                                                                                                      
+* [Commit messages](#messages)                                                                                                                                                                                                                                                                                               
+  * [7 rules](#always-follow-the-7-rules:)                                                                                                                                                                                                                                                                                    
+  * [Save your work](#save-your-works:)                                                                                                                                                                                                                                                                                       
+  * [Why not how](#why-not-how:)                                                                                                                                                                                                                                                                                              
+  * [Self explenatory messages](#self-explenatory-messages:)                                                                                                                                                                                                                                                                  
+  * [Future changes](#future-changes:)                                                                                                                                                                                                                                                                                        
+  * [Context key words](#common-commit-key)                                                                                                                                                                                                                                                                                   
+  * [Notes](#notes)                                                                                                                                                                                                                                                                                                           
+  * [Example](#if-you-are-looking-for)                                                                                                                                                                                                                                                                                        
+* [Git flow](#flow)                                                                                                                                                                                                                                                                                                          
+  * [Atomic changes]()                                                                                                                                                                                                                                                                                                        
+  * [Hot fix]()                                                                                                                                                                                                                                                                                                               
+  * [New realeses]()  
 
 ## Glossary
 
@@ -50,7 +59,7 @@ For example:\
 GOOD: If applied, this commit will... refactor subsystem X for readability\
 BAD: If applied, this commit will... fixed bug with Y
 
-### Do not risk to lose your works: 
+### Save your works: 
 If at the and of the day your task is not ready just commit and use has commit message `.` but when you finish the task remember to rebase with `git reabse -i …` and push with `git push -f ..`!
 
 ### Why not how:
