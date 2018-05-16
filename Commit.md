@@ -1,7 +1,7 @@
 # COMMIT
 ## Index
-* [Glossary]()
-  * Example 1
+* [Glossary](#glossary)
+  * [Example 1](#example-1)
   * Example 2
 * Commit messages
 * Git flow
