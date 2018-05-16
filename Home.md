@@ -3,5 +3,6 @@
 ## Summary:
 * Commit
 * Test
+* Code review
 * Javascript
 * ....
