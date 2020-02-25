@@ -81,6 +81,7 @@ If the code being changed still has future scope for improvements, or any known 
 **New** - implemented a new feature.\
 **Upgrade** - for a dependency upgrade\
 **Glossary** - changes words to better describe something
+**Migrate** - migrate from a lib/build system/ecc ecc to another one
 
 ### Initial commit messages:
 Just pick one https://blog.no-panic.at/2014/10/20/funny-initial-git-commit-messages/
